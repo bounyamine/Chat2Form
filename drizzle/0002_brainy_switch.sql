@@ -1,0 +1,1 @@
+ALTER TABLE "form_creation_session" ADD COLUMN "job_progress" jsonb;
